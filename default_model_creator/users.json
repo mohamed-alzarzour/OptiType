@@ -1,0 +1,210 @@
+{
+  "users": [
+    {
+      "name": "moha-test",
+      "sessions": [
+        {
+          "file": "session_20260426_175604.csv",
+          "samples": 518,
+          "per_position": {
+            "TM": 87,
+            "TR": 87,
+            "BR": 87,
+            "BL": 86,
+            "BM": 86,
+            "TL": 85
+          },
+          "consistency": 0.932,
+          "outlier_pct": 4.8,
+          "outlier_count": 25,
+          "collected_at": "2026-04-26T17:56:12.143947",
+          "accepted": false
+        },
+        {
+          "file": "session_20260427_100609.csv",
+          "samples": 505,
+          "per_position": {
+            "BM": 85,
+            "TL": 84,
+            "TM": 84,
+            "TR": 84,
+            "BL": 84,
+            "BR": 84
+          },
+          "consistency": 0.633,
+          "outlier_pct": 6.5,
+          "outlier_count": 33,
+          "collected_at": "2026-04-27T10:06:17.761109",
+          "accepted": true
+        },
+        {
+          "file": "session_20260427_130815.csv",
+          "samples": 510,
+          "per_position": {
+            "TL": 86,
+            "TM": 86,
+            "TR": 85,
+            "BR": 85,
+            "BL": 84,
+            "BM": 84
+          },
+          "consistency": 0.938,
+          "outlier_pct": 3.3,
+          "outlier_count": 17,
+          "collected_at": "2026-04-27T13:08:18.797656",
+          "accepted": true
+        }
+      ],
+      "accepted": true
+    },
+    {
+      "name": "youssef",
+      "sessions": [
+        {
+          "file": "session_20260426_182020.csv",
+          "samples": 522,
+          "per_position": {
+            "TL": 87,
+            "TM": 87,
+            "TR": 87,
+            "BL": 87,
+            "BM": 87,
+            "BR": 87
+          },
+          "consistency": 0.927,
+          "outlier_pct": 6.5,
+          "outlier_count": 34,
+          "collected_at": "2026-04-26T18:20:39.897373",
+          "accepted": true
+        },
+        {
+          "file": "session_20260427_022516.csv",
+          "samples": 522,
+          "per_position": {
+            "TL": 87,
+            "TM": 87,
+            "TR": 87,
+            "BL": 87,
+            "BM": 87,
+            "BR": 87
+          },
+          "consistency": 0.886,
+          "outlier_pct": 6.5,
+          "outlier_count": 34,
+          "collected_at": "2026-04-27T02:25:30.797393",
+          "accepted": true
+        },
+        {
+          "file": "session_20260427_125923.csv",
+          "samples": 505,
+          "per_position": {
+            "TM": 85,
+            "TL": 84,
+            "TR": 84,
+            "BL": 84,
+            "BM": 84,
+            "BR": 84
+          },
+          "consistency": 0.944,
+          "outlier_pct": 3.4,
+          "outlier_count": 17,
+          "collected_at": "2026-04-27T12:59:38.694083",
+          "accepted": true
+        }
+      ],
+      "accepted": true
+    },
+    {
+      "name": "abdulmalek",
+      "sessions": [
+        {
+          "file": "session_20260427_094953.csv",
+          "samples": 522,
+          "per_position": {
+            "TL": 87,
+            "TM": 87,
+            "TR": 87,
+            "BL": 87,
+            "BM": 87,
+            "BR": 87
+          },
+          "consistency": 0.927,
+          "outlier_pct": 3.8,
+          "outlier_count": 20,
+          "collected_at": "2026-04-27T09:50:13.092006",
+          "accepted": true
+        }
+      ],
+      "accepted": true
+    },
+    {
+      "name": "azzaldeen",
+      "sessions": [
+        {
+          "file": "session_20260427_123414.csv",
+          "samples": 517,
+          "per_position": {
+            "TL": 87,
+            "TR": 87,
+            "TM": 86,
+            "BL": 86,
+            "BR": 86,
+            "BM": 85
+          },
+          "consistency": 0.903,
+          "outlier_pct": 4.4,
+          "outlier_count": 23,
+          "collected_at": "2026-04-27T12:34:30.926641",
+          "accepted": false
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "name": "abudllah",
+      "sessions": [
+        {
+          "file": "session_20260427_124445.csv",
+          "samples": 518,
+          "per_position": {
+            "TM": 87,
+            "BL": 87,
+            "TL": 86,
+            "TR": 86,
+            "BM": 86,
+            "BR": 86
+          },
+          "consistency": 0.573,
+          "outlier_pct": 8.9,
+          "outlier_count": 46,
+          "collected_at": "2026-04-27T12:44:55.153808",
+          "accepted": true
+        }
+      ],
+      "accepted": true
+    },
+    {
+      "name": "amour-djonela-mombo-boungouendji",
+      "sessions": [
+        {
+          "file": "session_20260427_132758.csv",
+          "samples": 539,
+          "per_position": {
+            "TL": 90,
+            "TM": 90,
+            "TR": 90,
+            "BL": 90,
+            "BR": 90,
+            "BM": 89
+          },
+          "consistency": 0.899,
+          "outlier_pct": 5.0,
+          "outlier_count": 27,
+          "collected_at": "2026-04-27T13:28:04.801716",
+          "accepted": true
+        }
+      ],
+      "accepted": true
+    }
+  ]
+}

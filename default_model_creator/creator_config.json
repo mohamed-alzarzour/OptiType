@@ -1,0 +1,12 @@
+{
+  "camera_index": 1,
+  "rounds": 3,
+  "sec_per_visit": 15,
+  "countdown": 5.0,
+  "move_interval": 0.5,
+  "min_sample_interval": 0.5,
+  "zone_size": 6,
+  "randomize_order": true,
+  "test_split": 0.2,
+  "cv_folds": 5
+}

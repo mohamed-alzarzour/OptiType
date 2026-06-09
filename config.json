@@ -1,0 +1,19 @@
+{
+  "camera_index": 1,
+  "dwell_time": 2.0,
+  "confidence_threshold": 0.4,
+  "smooth_window": 7,
+  "cooldown": 1.2,
+  "model_key": "SVM",
+  "typing_layout": "alphabetical",
+  "mouse_step_size": 50,
+  "quick_toggle_dwell": 3.0,
+  "ia_rounds": 3,
+  "ia_sec_per_visit": 8,
+  "ia_countdown": 2.0,
+  "ia_move_interval": 0.5,
+  "ia_sample_interval": 0.5,
+  "ia_zone_size": 6,
+  "ia_randomize_order": true,
+  "ia_show_symbols": true
+}
