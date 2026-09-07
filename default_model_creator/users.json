@@ -18,7 +18,7 @@
           "outlier_pct": 4.8,
           "outlier_count": 25,
           "collected_at": "2026-04-26T17:56:12.143947",
-          "accepted": false
+          "accepted": true
         },
         {
           "file": "session_20260427_100609.csv",
@@ -35,7 +35,7 @@
           "outlier_pct": 6.5,
           "outlier_count": 33,
           "collected_at": "2026-04-27T10:06:17.761109",
-          "accepted": true
+          "accepted": false
         },
         {
           "file": "session_20260427_130815.csv",
