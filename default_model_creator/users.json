@@ -1,7 +1,7 @@
 {
   "users": [
     {
-      "name": "moha-test",
+      "name": "subject_01",
       "sessions": [
         {
           "file": "session_20260426_175604.csv",
@@ -58,7 +58,7 @@
       "accepted": true
     },
     {
-      "name": "youssef",
+      "name": "subject_02",
       "sessions": [
         {
           "file": "session_20260426_182020.csv",
@@ -115,7 +115,7 @@
       "accepted": true
     },
     {
-      "name": "abdulmalek",
+      "name": "subject_03",
       "sessions": [
         {
           "file": "session_20260427_094953.csv",
@@ -138,7 +138,7 @@
       "accepted": true
     },
     {
-      "name": "azzaldeen",
+      "name": "subject_04",
       "sessions": [
         {
           "file": "session_20260427_123414.csv",
@@ -161,7 +161,7 @@
       "accepted": false
     },
     {
-      "name": "abudllah",
+      "name": "subject_05",
       "sessions": [
         {
           "file": "session_20260427_124445.csv",
@@ -184,7 +184,7 @@
       "accepted": true
     },
     {
-      "name": "amour-djonela-mombo-boungouendji",
+      "name": "subject_06",
       "sessions": [
         {
           "file": "session_20260427_132758.csv",

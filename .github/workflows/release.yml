@@ -1,0 +1,92 @@
+name: Release — Linux (.deb, .AppImage, .tar.gz) & Windows (.exe, .zip)
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Linux build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y dpkg-dev libgl1 libglib2.0-0 libxcb-cursor0 libxkbcommon0 libegl1 libfontconfig1 libfuse2t64 || \
+          sudo apt-get install -y dpkg-dev libgl1 libglib2.0-0 libxcb-cursor0 libxkbcommon0 libegl1 libfontconfig1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install app dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt pyinstaller
+
+      - name: Download appimagetool
+        run: |
+          wget -q -O packaging/appimagetool-x86_64.AppImage https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage
+          chmod +x packaging/appimagetool-x86_64.AppImage
+
+      - name: Build .deb, .tar.gz, and .AppImage
+        run: |
+          chmod +x packaging/build_debian.sh
+          ./packaging/build_debian.sh
+
+      - name: Upload Linux Release Artifacts
+        uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/')
+        with:
+          files: |
+            packaging/out/*.deb
+            packaging/out/*.tar.gz
+            packaging/out/*.AppImage
+
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies and PyInstaller
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt pyinstaller
+
+      - name: Rebuild ML models natively for Windows
+        env:
+          PYTHONPATH: src
+        run: |
+          python -c "from optitype.ml import trainer; df=trainer.assemble_dataset(); res=trainer.train_all_models(df); trainer.save_all_models(res); print('Rebuilt', len(res), 'models')"
+
+      - name: Build standalone OptiType.exe
+        run: |
+          pyinstaller --clean --noconfirm packaging\build.spec
+
+      - name: Package Portable ZIP and Inno Setup Installer (.exe)
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path packaging\out | Out-Null
+          Compress-Archive -Path dist\OptiType -DestinationPath packaging\out\OptiType_8.0.0_windows_x64.zip -Force
+          iscc installer.iss
+          Copy-Item Output\OptiType_Setup_8.0.0.exe packaging\out\OptiType_Setup_8.0.0.exe -Force
+
+      - name: Upload Windows Release Artifacts
+        uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/')
+        with:
+          files: |
+            packaging/out/OptiType_Setup_*.exe
+            packaging/out/OptiType_*_windows_x64.zip
