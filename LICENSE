@@ -1,21 +1,37 @@
-MIT License
+OptiType — Freeware & All Rights Reserved License
 
-Copyright (c) 2026 Mohamed Alzarzour
+Copyright (c) 2026 Mohamed Alzarzour. All Rights Reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Free Application Usage (Compiled Releases)
+   The official prebuilt OptiType desktop application packages (Linux .deb,
+   .AppImage, .tar.gz, and Windows .exe installer / portable .zip) distributed
+   through official OptiType channels (optitype.moha5o.me and official GitHub
+   Releases) are FREE to download and use for personal, educational, and
+   assistive accessibility purposes.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. Source Code, Models & Brand Assets — Strictly Reserved
+   This repository is published for portfolio, demonstration, and official
+   release distribution purposes only. All source code, machine-learning
+   models, datasets, user-interface designs, documentation, screenshots,
+   logos, icons, and brand assets remain the exclusive intellectual property
+   of Mohamed Alzarzour.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+   Without prior written permission from the author, you may NOT:
+   - Copy, clone for reuse, modify, adapt, or create derivative works from
+     the source code, datasets, or trained models;
+   - Redistribute, re-host, sublicense, sell, or repackage the source code
+     or compiled application binaries;
+   - Use the OptiType name, logos, screenshots, or visual brand assets in
+     other projects, products, or publications (commercial or non-commercial);
+   - Reverse-engineer, decompile, or extract proprietary assets from the
+     compiled packages.
+
+3. Disclaimer of Warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+   FROM THE USE OF THE SOFTWARE.
+
+For licensing inquiries or written permission, contact:
+Mohamed Alzarzour — https://moha5o.me

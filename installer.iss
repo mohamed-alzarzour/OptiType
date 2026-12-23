@@ -55,7 +55,7 @@ Name: "english"; MessagesFile: "compiler:Default.isl"
 [Messages]
 SetupWindowTitle=OptiType Setup
 WelcomeLabel1=Type with your eyes.
-WelcomeLabel2=OptiType transforms any standard webcam into a hands-free spatial gaze keyboard and translucent desktop overlay — 100%% offline and free.%n%n• 6-zone spatial gaze keyboard & desktop overlay%n• Offline English & Turkish word prediction%n• Blink-tolerant dwell & 5 adaptive ML classifiers%n%nOpen-source software under the MIT License.
+WelcomeLabel2=OptiType transforms any standard webcam into a hands-free spatial gaze keyboard and translucent desktop overlay — 100%% offline and free to use.%n%n• 6-zone spatial gaze keyboard & desktop overlay%n• Offline English & Turkish word prediction%n• Blink-tolerant dwell & 5 adaptive ML classifiers%n%nFree for personal & accessibility use. All Rights Reserved.
 WizardSelectDir=Choose Install Folder
 SelectDirDesc=Pick where OptiType should be installed on your PC.
 SelectDirLabel3=OptiType will be installed into the folder below.

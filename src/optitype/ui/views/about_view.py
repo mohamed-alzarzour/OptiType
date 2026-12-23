@@ -50,10 +50,10 @@ class AboutView(QWidget):
         self.set_theme("dark")
 
         desc = QLabel(
-            "An open-source assistive technology system enabling hands-free typing using only "
-            "a standard webcam — completely offline and free. Powered by PySide6 (Qt 6), "
-            "MediaPipe 478-point tracking, 3D head-pose features, blink filtering, offline "
-            "EN/TR word prediction, and a translucent Desktop Overlay."
+            "A free, 100% offline assistive technology system enabling hands-free typing using "
+            "only a standard webcam. Powered by PySide6 (Qt 6), MediaPipe 478-point tracking, "
+            "3D head-pose features, blink filtering, offline EN/TR word prediction, and a "
+            "translucent Desktop Overlay. © 2026 Mohamed Alzarzour — All Rights Reserved."
         )
         desc.setWordWrap(True)
         desc.setAlignment(Qt.AlignmentFlag.AlignCenter)
